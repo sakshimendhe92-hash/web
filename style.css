@@ -1,0 +1,246 @@
+/* Google Font: Poppins is linked in index.html */
+:root {
+  --navy: #172554;
+  --blue: #1e3a8a;
+  --accent: #3157a4;
+  --light: #f3f6fc;
+  --text: #263449;
+  --muted: #dbeafe;
+  --white: #ffffff;
+  --border: #dce4f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--light);
+}
+
+.container {
+  width: min(100% - 40px, 1050px);
+  margin-inline: auto;
+}
+
+.site-header {
+  padding: 30px 0;
+  color: var(--white);
+  background: linear-gradient(120deg, var(--navy), var(--blue));
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.site-header p {
+  margin: 5px 0 0;
+  color: var(--muted);
+}
+
+.site-nav {
+  background: #24458f;
+  box-shadow: 0 3px 12px #17255420;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding-block: 13px;
+}
+
+.nav-links a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  color: #bfdbfe;
+  transform: translateY(-2px);
+}
+
+main {
+  padding-block: 30px;
+}
+
+.panel {
+  margin-bottom: 22px;
+  padding: 25px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 5px 18px #1725540d;
+}
+
+.panel h2 {
+  margin: 0 0 16px;
+  color: var(--blue);
+  font-size: 1.45rem;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.profile-image {
+  width: 112px;
+  height: 112px;
+  flex: 0 0 112px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.skills-list li {
+  padding: 7px 15px;
+  color: var(--blue);
+  background: #e7efff;
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.project-card {
+  padding: 18px;
+  background: #fbfcff;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px #17255418;
+}
+
+.project-card h3 {
+  margin: 0 0 8px;
+  color: var(--navy);
+}
+
+.project-card p {
+  margin: 0;
+}
+
+.contact-form label {
+  display: block;
+  margin: 12px 0 5px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 11px 12px;
+  font: inherit;
+  color: var(--text);
+  border: 1px solid #bdc9dc;
+  border-radius: 8px;
+  background: var(--white);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 3px solid #bfdbfe;
+  border-color: var(--accent);
+}
+
+.contact-form button {
+  margin-top: 15px;
+  padding: 11px 20px;
+  color: var(--white);
+  background: var(--blue);
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.contact-form button:hover {
+  background: var(--navy);
+  transform: translateY(-2px);
+}
+
+.site-footer {
+  padding: 18px 20px;
+  color: var(--white);
+  text-align: center;
+  background: var(--navy);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* Tablet and mobile layout */
+@media (max-width: 700px) {
+  .container {
+    width: min(100% - 28px, 540px);
+  }
+
+  .nav-links {
+    gap: 12px 20px;
+  }
+
+  .panel {
+    padding: 19px;
+  }
+
+  .about-content {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Small phone adjustments */
+@media (max-width: 380px) {
+  .site-header {
+    padding: 23px 0;
+  }
+
+  .nav-links {
+    gap: 8px 14px;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+}
