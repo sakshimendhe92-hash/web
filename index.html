@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple student portfolio website">
+  <title>My Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #243047; background: #f4f7fb; }
+    header { background: #172554; color: white; padding: 28px 8%; }
+    header h1 { margin: 0; font-size: 2rem; }
+    header p { margin: 4px 0 0; color: #dbeafe; }
+    nav { background: #1e3a8a; padding: 12px 8%; }
+    nav a { color: white; text-decoration: none; margin-right: 24px; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 1000px; margin: 28px auto; padding: 0 20px; }
+    section { background: white; margin-bottom: 22px; padding: 24px; border-radius: 12px; box-shadow: 0 3px 14px #17255412; }
+    h2 { color: #1e3a8a; margin-top: 0; }
+    .about-wrap { display: flex; gap: 22px; align-items: center; }
+    .avatar { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; padding-left: 20px; }
+    .skills li { background: #dbeafe; padding: 7px 14px; border-radius: 20px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { border: 1px solid #dbe3f0; border-radius: 10px; padding: 16px; background: #fbfdff; }
+    .card h3 { margin-top: 0; color: #172554; }
+    label { display: block; margin: 12px 0 5px; font-weight: bold; }
+    input, textarea { width: 100%; padding: 10px; border: 1px solid #bac7d8; border-radius: 7px; font: inherit; }
+    button { margin-top: 14px; background: #1d4ed8; color: white; border: 0; border-radius: 7px; padding: 11px 20px; cursor: pointer; }
+    footer { text-align: center; padding: 20px; color: white; background: #172554; }
+    @media (max-width: 650px) { .about-wrap { flex-direction: column; align-items: flex-start; } .cards { grid-template-columns: 1fr; } nav a { display: inline-block; margin: 5px 12px 5px 0; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Alex Morgan</h1>
+    <p>Computer Science Student | Aspiring Web Developer</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-wrap">
+        <img class="avatar" src="https://placehold.co/160x160/1e3a8a/ffffff?text=AM" alt="Placeholder profile portrait with the initials AM">
+        <p>Hello! I am a computer science student who enjoys learning how websites work. I like turning ideas into simple, useful digital experiences and continuously improving my technical skills.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Problem Solving</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Personal Portfolio</h3>
+          <p>A responsive website introducing my background, skills and work.</p>
+        </article>
+        <article class="card">
+          <h3>Task Planner</h3>
+          <p>A simple task list concept for organizing everyday study activities.</p>
+        </article>
+        <article class="card">
+          <h3>Weather Dashboard</h3>
+          <p>A sample dashboard layout for displaying weather information.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="get">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Enter your email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alex Morgan. Created with HTML and CSS.</p>
+  </footer>
+</body>
+</html>
